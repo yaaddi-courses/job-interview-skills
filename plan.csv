@@ -1,0 +1,53 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Before the Interview,Know the Role and Company,How do you read a job description?,1,Job description|Required skills|Nice-to-have skills,Job description,teach,2
+Before the Interview,Know the Role and Company,What should you research?,1,Company mission|Products and customers|Recent news,,teach,10
+Before the Interview,Know the Role and Company,Who will interview you?,1,Interviewer's role|LinkedIn profile,LinkedIn,teach,18
+Before the Interview,Prepare Your Stories,What is the STAR method?,1,Situation|Task|Action|Result,STAR method,teach,26
+Before the Interview,Prepare Your Stories,How do you choose your stories?,1,Achievement inventory|Match stories to the job,,teach,36
+Before the Interview,Prepare Your Stories,Why put numbers in your answers?,1,Quantify results|Specific examples,,teach,44
+Before the Interview,Logistics and First Impressions,What do you do the day before?,1,Confirm time and place|Plan the route|Prepare documents,,teach,52
+Before the Interview,Logistics and First Impressions,How should you dress?,1,Dress one level up|Research the dress code,,teach,60
+Before the Interview,Logistics and First Impressions,How early should you arrive?,1,Ten to fifteen minutes early|Be polite to everyone,,teach,68
+Before the Interview,Logistics and First Impressions,Review: preparing for the interview,1,Job description|STAR method|Quantify results|Company mission|Dress code,,review,76
+Types of Interviews,Phone and Video Interviews,What is a phone screen?,2,Phone screen|Short first call,Phone screen,teach,85
+Types of Interviews,Phone and Video Interviews,How do you set up a video interview?,2,Camera at eye level|Good lighting|Quiet background,,teach,93
+Types of Interviews,Phone and Video Interviews,How do you stay engaged on video?,2,Look at the camera|Test your tech|Have notes ready,,teach,101
+Types of Interviews,Behavioral and Situational Questions,What is a behavioral question?,2,Behavioral question|Tell me about a time,Behavioral question,teach,109
+Types of Interviews,Behavioral and Situational Questions,What is a situational question?,2,Situational question|What would you do,Situational question,teach,117
+Types of Interviews,Behavioral and Situational Questions,How do you answer in about two minutes?,2,Two-minute answer|Lead with the result,,teach,125
+Types of Interviews,"Panel, Technical and Case Interviews",What is a panel interview?,2,Panel interview|Address everyone,Panel interview,teach,133
+Types of Interviews,"Panel, Technical and Case Interviews",What is a technical interview?,2,Technical interview|Think aloud,,teach,141
+Types of Interviews,"Panel, Technical and Case Interviews",What is a case interview?,3,Case interview|Structure your approach,Case interview,teach,149
+Types of Interviews,"Panel, Technical and Case Interviews",Review: interview types,2,Phone screen|Behavioral question|Situational question|Panel interview|Case interview,,review,157
+Answering Common Questions,Tell Me About Yourself,What is the present-past-future answer?,2,Present|Past|Future,Elevator pitch,teach,166
+Answering Common Questions,Tell Me About Yourself,What should you leave out?,2,Personal details|Unrelated history|Long stories,,teach,174
+Answering Common Questions,Strengths and Weaknesses,How do you answer about strengths?,2,Pick relevant strengths|Prove with an example,,teach,182
+Answering Common Questions,Strengths and Weaknesses,How do you answer about weaknesses?,2,Real weakness|How you are improving,,teach,190
+Answering Common Questions,Strengths and Weaknesses,Which weakness answers fail?,2,I'm a perfectionist|Claiming no weaknesses,,teach,198
+Answering Common Questions,Why This Job?,Why do you want this job?,2,Role fit|Company fit|Growth,,teach,206
+Answering Common Questions,Why This Job?,Why are you leaving your job?,2,Stay positive|Focus on what you seek,,teach,214
+Answering Common Questions,Why This Job?,What does culture fit mean?,2,Culture fit|Shared values,Culture fit,teach,222
+Answering Common Questions,Tough Questions,How do you explain a gap?,3,Employment gap|Be honest and brief,,teach,230
+Answering Common Questions,Tough Questions,Tell me about a failure,3,Own the mistake|What you learned,,teach,238
+Answering Common Questions,Tough Questions,Tell me about a conflict,3,Stay calm and factual|Resolution,,teach,246
+Answering Common Questions,Tough Questions,Review: answering questions,3,Elevator pitch|Culture fit|Real weakness|Employment gap|Quantify results,,review,254
+The Conversation,Body Language and Voice,What does body language say?,2,Handshake|Eye contact|Posture,,teach,263
+The Conversation,Body Language and Voice,How should you speak?,2,Pace|Clarity|Avoid filler words,,teach,271
+The Conversation,Body Language and Voice,How do you listen in an interview?,2,Active listening|Pause before answering,Active listening,teach,279
+The Conversation,Handling Nerves,How do you calm nerves beforehand?,2,Practice aloud|Breathing|Mock interview,Mock interview,teach,287
+The Conversation,Handling Nerves,What if your mind goes blank?,2,Ask to repeat|Take a breath,,teach,295
+The Conversation,Handling Nerves,What mistakes should you avoid?,2,Being late|Speaking badly of employers|Not asking questions,,teach,303
+The Conversation,Questions to Ask,Why ask questions?,2,Show interest|Check fit for you,,teach,311
+The Conversation,Questions to Ask,Good questions to ask,2,Day-to-day work|Success in the first year|Team and growth,,teach,319
+The Conversation,Questions to Ask,Questions to avoid early,2,Salary too soon|Questions answered online,,teach,327
+The Conversation,Questions to Ask,Review: the conversation,2,Eye contact|Active listening|Mock interview|Show interest|Day-to-day work,,review,335
+After the Interview,Closing and Follow-up,How do you close an interview?,2,Restate your interest|Ask about next steps,,teach,344
+After the Interview,Closing and Follow-up,What is a thank-you note?,2,Thank-you note|Send within 24 hours,Thank-you note,teach,352
+After the Interview,Closing and Follow-up,What if you hear nothing?,2,Follow up politely|Wait one week,,teach,360
+After the Interview,"Salary, Offers and Negotiation",How do you answer salary questions?,3,Salary range|Research market pay,Salary range,teach,368
+After the Interview,"Salary, Offers and Negotiation",What is total compensation?,3,Total compensation|Benefits,Total compensation,teach,376
+After the Interview,"Salary, Offers and Negotiation",How do you negotiate an offer?,3,Counteroffer|Be polite and specific,Counteroffer,teach,384
+After the Interview,"Salary, Offers and Negotiation",What if you are rejected?,3,Ask for feedback|Keep the relationship,,teach,392
+After the Interview,References and Next Steps,How do you use references?,2,Reference|Ask permission first,Reference,teach,400
+After the Interview,References and Next Steps,How do you accept or decline?,3,Accept in writing|Decline gracefully,,teach,408
+After the Interview,References and Next Steps,Review: after the interview,3,Thank-you note|Salary range|Counteroffer|Reference|Total compensation,,review,416
